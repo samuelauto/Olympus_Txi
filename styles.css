@@ -1,0 +1,59 @@
+/* Estilos generales del cuerpo de la página */
+body {
+    background-color: #000000; /* Fondo negro */
+    color: #FFD700; /* Color del texto dorado */
+    font-family: 'Cinzel', serif; /* Tipografía temática de Google Fonts */
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Contenedor principal */
+.container {
+    max-width: 1000px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Estilo del logo */
+.logo {
+    width: 180px;
+    height: auto;
+    margin-bottom: 30px;
+}
+
+/* Estilo del texto promocional */
+.promo-text {
+    font-size: 1.3rem; /* Tamaño de letra legible */
+    line-height: 1.6; /* Espacio entre líneas */
+    margin-bottom: 40px;
+}
+
+/* Estilo del botón de llamada a la acción (Call to Action) */
+.cta-button {
+    background-color: #FFD700; /* Fondo dorado */
+    color: #000000; /* Texto negro */
+    border: none;
+    padding: 18px 40px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    font-family: 'Cinzel', serif;
+    cursor: pointer;
+    border-radius: 8px;
+    text-transform: uppercase; /* Letras en mayúscula */
+    letter-spacing: 1px;
+    transition: all 0.3s ease; /* Transición suave para efectos */
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.4); /* Sombra dorada sutil */
+}
+
+/* Efecto al pasar el mouse sobre el botón */
+.cta-button:hover {
+    transform: scale(1.05); /* Aumenta ligeramente de tamaño */
+    background-color: #fff06b; /* Un dorado más brillante */
+    box-shadow: 0 0 25px rgba(255, 215, 0, 0.7); /* Sombra más intensa */
+}
